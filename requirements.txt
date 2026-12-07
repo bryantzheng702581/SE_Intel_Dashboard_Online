@@ -1,8 +1,9 @@
-streamlit
-pandas
-openpyxl
-xlrd
+streamlit>=1.40
+pandas>=3.0
+numpy
 pyarrow
 plotly
+openpyxl
+xlrd
+pycountry
 psutil
-duckdb
